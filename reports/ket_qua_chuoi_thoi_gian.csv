@@ -1,0 +1,5 @@
+﻿Mô hình dự báo cấp ngày (Test 09–12/2012),MAE (lượt/ngày),RMSE (lượt/ngày),R2
+"Holt-Winters (thuần chuỗi thời gian, không thời tiết)",1790.4,2431.0,-0.539
+"SARIMAX(1,1,1)(1,0,1,7) + Biến ngoại sinh thời tiết",1085.2,1353.9,0.5226
+HGB tách nhóm từ D4b (cộng gộp 24h → ngày),911.5,1024.8,0.7265
+"HGB + Lag từ D4b (tác nghiệp, cộng gộp ngày)",304.7,361.5,0.966

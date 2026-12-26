@@ -1,0 +1,11 @@
+﻿Kiểm tra,Số dòng vi phạm,Tổng,Tỉ lệ,Hành động / Kết quả sau D3
+Ô thiếu tường minh (NaN) ở biến cốt lõi,0,121653,0.00%,Sạch 100% (chỉ cột lag ở 1–168h đầu là NaN tự nhiên)
+"Dòng trùng (dteday, hr)",0,17379,0.00%,Không trùng lặp
+Giờ thiếu dòng trên lưới 24×731 (hour_full_grid),0,17544,0.00%,"Đã tái lập đủ 17.544 giờ (điền cnt=0 cho 165 giờ thiếu, giữ nguyên tổng cnt)"
+cnt ≠ casual + registered,0,17379,0.00%,Nhất quán 100%
+windspeed = 0,0,17379,0.00%,"Đã nội suy thời gian (giữ liên tục giờ kề & vùng gió nhẹ, không tạo đỉnh giả)"
+hum = 0 (độ ẩm 0%),0,17379,0.00%,Đã nội suy 22 giờ ngày 2011-03-10
+Dư thừa biến temp_C vs atemp_C (ρ=0.99),0,1,0.00%,Đã loại atemp_C khỏi tập đặc trưng mô hình
+Nhãn season lệch thực tế,0,4,0.00%,"Đã tạo season_name chuẩn: 1=Đông, 2=Xuân, 3=Hè, 4=Thu"
+weathersit = 4 (quá hiếm),0,17379,0.00%,Đã gộp 3 giờ mức 4 vào mức 3
+Tổng cnt: hour_full_grid ≠ day.csv,0,1,0.00%,"Khớp tuyệt đối: 3,292,679"

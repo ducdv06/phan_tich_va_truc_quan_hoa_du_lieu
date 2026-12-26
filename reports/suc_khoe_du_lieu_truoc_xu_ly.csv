@@ -1,0 +1,15 @@
+﻿Kiểm tra,Số dòng vi phạm,Tổng,Tỉ lệ,Nhận xét
+Ô thiếu tường minh (NaN),0,295443,0.00%,Không có NaN nhưng có thiếu ẩn
+"Dòng trùng (dteday, hr)",0,17379,0.00%,Không trùng lặp
+Giờ thiếu dòng trên lưới 24×731,165,17544,0.94%,98/165 giờ ở 2–5h sáng; 36 giờ bão Sandy 29–30/10/2012
+cnt ≠ casual + registered,0,17379,0.00%,Nhất quán 100%
+windspeed = 0,2180,17379,12.54%,Khoảng trống 0 → 6 km/h: nghi thiếu mã hóa bằng 0
+hum = 0 (độ ẩm 0%),22,17379,0.13%,Bất hợp lý vật lý (cả 22 dòng rơi vào ngày 2011-03-10)
+atemp = 0 (nhiệt cảm nhận = 0),2,17379,0.01%,Ngày rét kỷ lục 2011-01-22 (temp=0.02–0.04); xem chú thích
+Nhãn season trong Readme lệch thực tế,4,4,100.00%,"season=1 là Đông (TB 12.3°C), 2=Xuân, 3=Hè (29.0°C), 4=Thu"
+holiday = 1 mà workingday = 1,0,17379,0.00%,Nhất quán logic
+"workingday sai quy tắc (T2–T6, không lễ)",0,17379,0.00%,Nhất quán
+weekday không khớp dteday,0,17379,0.00%,Nhất quán
+mnth/yr không khớp dteday,0,17379,0.00%,Nhất quán
+weathersit = 4 (rất xấu),3,17379,0.02%,Quá hiếm (3 giờ) → gộp vào mức 3 ở D3
+Tổng cnt: hour ≠ day,0,1,0.00%,"Khớp 100%: hour=3,292,679 | day=3,292,679"

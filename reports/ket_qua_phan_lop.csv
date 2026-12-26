@@ -1,0 +1,6 @@
+﻿Mô hình phân lớp,Accuracy,Precision,Recall,F1-score,ROC-AUC,PR-AUC
+Gaussian NB (tự cài = sklearn),0.8324,0.9353,0.5911,0.7244,0.922,0.8949
+Logistic Regression,0.894,0.8456,0.8755,0.8603,0.9562,0.917
+k-NN Phân lớp (tự cài = sklearn),0.856,0.9188,0.6729,0.7768,0.9373,0.9036
+Decision Tree Classifier,0.8546,0.9141,0.6729,0.7752,0.9327,0.8862
+Random Forest (ngưỡng CV=0.21),0.9072,0.8279,0.948,0.8839,0.9747,0.9565

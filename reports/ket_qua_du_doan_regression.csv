@@ -1,0 +1,12 @@
+﻿Mô hình,Kịch bản,MAE,RMSE,R2,RMSLE
+Baseline (Mean giờ × loại ngày),Lập lịch trước,94.78,138.53,0.595,0.5955
+Ridge Regression (biến gốc),Lập lịch trước,86.14,116.48,0.7136,0.9753
+Ridge Regression (log1p),Lập lịch trước,64.96,96.29,0.8043,0.5437
+k-NN Hồi quy tự cài (Euclid),Lập lịch trước,76.2,109.75,0.7458,0.6514
+k-NN Hồi quy (distance + log1p),Lập lịch trước,80.15,116.76,0.7123,0.6504
+"Cây hồi quy (Decision Tree, log1p)",Lập lịch trước,58.47,91.28,0.8242,0.5048
+"Rừng ngẫu nhiên (Random Forest, gộp)",Lập lịch trước,54.72,81.66,0.8592,0.4323
+Rừng ngẫu nhiên (tách vãng lai + ĐK),Lập lịch trước,53.63,79.84,0.8655,0.4253
+HistGradientBoosting (gộp cnt),Lập lịch trước,44.2,67.1,0.905,0.369
+HistGradientBoosting (tách vãng lai+ĐK),Lập lịch trước,47.04,70.47,0.8952,0.3734
+HistGradientBoosting + Lag 1h/24h/168h,Tác nghiệp 1h,27.77,44.39,0.9584,0.2631
